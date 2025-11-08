@@ -6,3 +6,14 @@ langchain-core
 python-dotenv
 langchain-groq
 streamlit
+langchain-text-splitters
+pypdf
+faiss-cpu
+langchain-classic
+langchain-chroma
+langchain-huggingface
+sentence-transformers
+arxiv
+wikipedia
+beautifulsoup4
+ddgs
